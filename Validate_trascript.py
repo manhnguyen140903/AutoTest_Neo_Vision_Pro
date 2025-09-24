@@ -52,7 +52,7 @@ You are a judge for evaluating the accuracy of a speech recognition system.
       - Round the result to two decimal places.
 
 **Output Format:**
-ONLY Respond in JSON format with two main fields:
+ONLY Respond in JSON format with two main fields in VIETNAMESE:
 
   - **`percent`**: The accuracy percentage.
   - **`detail_error`**: An object containing lists for wrong( include expected and actual), missing, and extra words.
